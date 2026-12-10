@@ -1,0 +1,8 @@
+{"name": "Electronics", "description": "Electronic gadgets and devices", "image": "/images/categories/electronics.jpg"}
+{"name": "Clothing", "description": "Fashion and apparel", "image": "/images/categories/clothing.jpg"}
+{"name": "Books", "description": "Books and literature", "image": "/images/categories/books.jpg"}
+{"name": "iPhone 13", "description": "Latest iPhone model with advanced features", "price": 999.99, "category": "Electronics", "image": "/images/products/iphone13.jpg", "rating": 4.5, "stock": 50}
+{"name": "MacBook Pro", "description": "Powerful laptop for professionals", "price": 1299.99, "category": "Electronics", "image": "/images/products/macbook.jpg", "rating": 4.8, "stock": 30}
+{"name": "Cotton T-Shirt", "description": "Comfortable casual wear", "price": 19.99, "category": "Clothing", "image": "/images/products/tshirt.jpg", "rating": 4.2, "stock": 100}
+{"name": "Denim Jeans", "description": "Classic blue jeans", "price": 49.99, "category": "Clothing", "image": "/images/products/jeans.jpg", "rating": 4.0, "stock": 75}
+{"name": "The Great Gatsby", "description": "Classic novel by F. Scott Fitzgerald", "price": 9.99, "category": "Books", "image": "/images/products/gatsby.jpg", "rating": 4.7, "stock": 200} 

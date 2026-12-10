@@ -1,0 +1,113 @@
+---
+description: 
+globs: *.tsx,*.ts
+alwaysApply: false
+---
+# My Shop App
+
+Use this document as instructional context for an AI-powered code editor. It contains detailed descriptions of the project’s architecture, technology choices, directory layout, setup steps, and coding guidelines.
+
+---
+
+## 1. Overview
+
+**Project Name:** My Shop App  
+**Description:** A modern e-commerce platform built with Next.js 14, TypeScript, Tailwind CSS, and Shadcn UI. Designed for high performance, developer productivity, and flexible UI customization.
+
+### Intended Use for AI Editor
+- **Contextual Awareness:** Provides the AI editor with project-specific terminology and file organization.  
+- **Auto-Completion & Snippets:** Enables generation of boilerplate code aligned with established conventions.  
+- **Best-Practice Enforcement:** Guides style and architecture decisions consistently across the codebase.
+
+---
+
+## 2. Tech Stack & Commands
+
+| Category              | Technology / Tool               | Purpose                                  | CLI Commands                                             |
+|-----------------------|---------------------------------|------------------------------------------|----------------------------------------------------------|
+| Framework             | Next.js 14 (App Router)         | Server-side rendering, routing, SSR/SSG  | `bun dev` to start dev server                           |
+| Language              | TypeScript                      | Type safety, catch errors early         | —                                                        |
+| Styling               | Tailwind CSS                    | Utility-first, responsive styling       | —                                                        |
+| UI Components         | Shadcn UI                       | Accessible, pre-built UI primitives     | `bunx shadcn@latest init`<br>`bunx shadcn@latest add button`<br>`bunx shadcn@latest add card` |
+| State Management      | Zustand                         | Lightweight global state                | —                                                        |
+| Animations            | Framer Motion                   | Smooth transitions, animations          | `bun add motion`                                         |
+
+> **Instruction for AI:** When scaffolding new components or pages, automatically import and configure Shadcn UI primitives and Zustand stores according to this table.
+
+---
+
+## 3. Directory Structure
+
+```text
+src/
+├── app/                    # Next.js App Router
+│   ├── account/           # User account pages (settings, profile)
+│   ├── auth/              # Sign-in, sign-up, password reset
+│   ├── cart/              # Shopping cart and checkout flow
+│   ├── categories/        # Category listing and filtering
+│   ├── products/          # Product lists, detail pages
+│   └── layout.tsx         # Root layout & global providers
+├── components/            # Reusable components
+│   ├── ui/               # Shadcn UI wrappers and overrides
+│   └── product/          # Product-specific UI (cards, badges)
+├── lib/                  # Helpers and state stores
+│   ├── store/            # Zustand stores configuration
+│   ├── api.ts            # API call abstractions
+│   └── utils.ts          # Shared utility functions
+└── styles/               # Custom global and theme CSS (if any)
+``` 
+
+> **Instruction for AI:** Suggest file paths when generating new features in `app/` or `components/`. Maintain this hierarchy strictly.
+
+---
+
+## 4. Setup & Development Workflow
+
+1. **Clone Repository**
+   ```bash
+   git clone <repository-url>
+   cd my-shop-app
+   ```
+2. **Install Dependencies**
+   ```bash
+   bun install
+   ```
+3. **Initialize Shadcn UI**
+   ```bash
+   bunx --bun shadcn@latest init
+   ```
+4. **Add Required Components**
+   ```bash
+   bunx --bun shadcn@latest add button
+   bunx --bun shadcn@latest add card
+   ```
+5. **Start Development Server**
+   ```bash
+   bun dev
+   ```
+6. **Access in Browser**
+   > http://localhost:3000
+
+> **Instruction for AI:** After setup, verify that the AI editor suggests Tailwind class autocompletion and Shadcn UI imports correctly.
+
+---
+
+## 5. Coding & Style Guidelines
+
+1. **Component Placement**  
+   - Reusable UI elements → `components/ui/`  
+   - Feature-specific components → respective feature folder (e.g., `components/product/`)
+2. **Styling Rules**  
+   - Always use Tailwind utility classes.  
+   - Follow the design tokens and color palette defined in the project.  
+   - Ensure mobile-first, responsive layouts.
+3. **State Management**  
+   - Use Zustand for global state (e.g., cart, user session).  
+   - Local state remains within component when only relevant to that component.  
+   - Hydrate state in `ServerComponent` or via `StoreHydration.tsx`.
+4. **Code Quality**  
+   - TypeScript: Explicitly type props and return values.  
+   - Linting & Formatting: ESLint and Prettier must pass before merging.  
+   - Commit Messages: Use Conventional Commits (feat:, fix:, docs:, chore:).
+
+> **Instruction for AI:** Enforce these guidelines by flagging deviations and suggesting corrections automatically.

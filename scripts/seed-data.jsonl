@@ -1,0 +1,6 @@
+{"name": "Nike Air Max", "description": "Classic Nike sneakers with Air cushioning", "price": 129.99, "category": "shoes", "image": "/products/nike-air-max.jpg", "rating": 4.5, "stock": 50}
+{"name": "Adidas Ultraboost", "description": "Running shoes with responsive Boost cushioning", "price": 179.99, "category": "shoes", "image": "/products/adidas-ultraboost.jpg", "rating": 4.8, "stock": 35}
+{"name": "Levi's 501 Jeans", "description": "Classic straight fit jeans", "price": 69.99, "category": "clothing", "image": "/products/levis-501.jpg", "rating": 4.3, "stock": 100}
+{"name": "Nike Dri-FIT T-Shirt", "description": "Moisture-wicking athletic t-shirt", "price": 29.99, "category": "clothing", "image": "/products/nike-drifit.jpg", "rating": 4.6, "stock": 75}
+{"name": "Apple Watch Series 7", "description": "Smart watch with health monitoring features", "price": 399.99, "category": "accessories", "image": "/products/apple-watch.jpg", "rating": 4.7, "stock": 25}
+{"name": "Ray-Ban Aviator", "description": "Classic aviator sunglasses", "price": 154.99, "category": "accessories", "image": "/products/rayban-aviator.jpg", "rating": 4.4, "stock": 40} 
